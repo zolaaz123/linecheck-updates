@@ -1,10 +1,10 @@
 {
-  "version": "0.1.35",
-  "url": "https://github.com/zolaaz123/linecheck-updates/releases/download/v0.1.35/linecheck-update-0.1.35.tar.gz",
-  "sha256": "ba1477000336c44fb6e5e07a97e2fc15b80a935e93f61935c27275f906d8f074",
-  "size": 2274334,
+  "version": "0.1.105",
+  "url": "https://github.com/zolaaz123/linecheck-updates/releases/download/v0.1.105/linecheck-update-0.1.105.tar.gz",
+  "sha256": "a5f6aa7ebd86c8f575ba17be3349254df703f68b6e906c5475d8f72f2151ba55",
+  "size": 2833322,
   "minShell": "0.1.0",
-  "panelApi": 1,
+  "panelApi": 2,
   "notes": "",
-  "signature": "95FWnvkA1FqQP1OnBTqKFYCDjIaG1j1ZtF5tU5ZUmX8hbzU2NcLJ4BNdDUW+8WBoUIpVj1ktFaEMd3pWD3etDw=="
+  "signature": "zpPWwJuhmHN1Q3yDv84+cSILHHToQH1QSbdZSXXIIWrdBomwJWoIo1ouC/7p3OyhQuvOPy0luB5OTgquDtI5Aw=="
 }
